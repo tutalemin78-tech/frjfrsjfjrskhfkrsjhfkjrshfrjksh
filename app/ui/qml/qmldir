@@ -1,0 +1,26 @@
+singleton Theme 1.0 Theme.qml
+Avatar 1.0 Avatar.qml
+AccentButton 1.0 AccentButton.qml
+IconButton 1.0 IconButton.qml
+Ripple 1.0 Ripple.qml
+Toast 1.0 Toast.qml
+FloodBanner 1.0 FloodBanner.qml
+SetupPage 1.0 SetupPage.qml
+LoginPage 1.0 LoginPage.qml
+Sidebar 1.0 Sidebar.qml
+ChatView 1.0 ChatView.qml
+MessageBubble 1.0 MessageBubble.qml
+VoiceRow 1.0 VoiceRow.qml
+Composer 1.0 Composer.qml
+TypingBar 1.0 TypingBar.qml
+QueuePanel 1.0 QueuePanel.qml
+SmallButton 1.0 SmallButton.qml
+WpmSlider 1.0 WpmSlider.qml
+ComboTab 1.0 ComboTab.qml
+CorrectionsTab 1.0 CorrectionsTab.qml
+InterfaceTab 1.0 InterfaceTab.qml
+SettingsDialog 1.0 SettingsDialog.qml
+PhotoViewer 1.0 PhotoViewer.qml
+AccountDrawer 1.0 AccountDrawer.qml
+ForwardPicker 1.0 ForwardPicker.qml
+DebugOverlay 1.0 DebugOverlay.qml

@@ -1,0 +1,7 @@
+telethon>=1.36
+PySide6>=6.6
+pymorphy3>=2.0
+pymorphy3-dicts-ru
+pymorphy3-dicts-uk
+regex>=2023.0
+segno>=1.6
